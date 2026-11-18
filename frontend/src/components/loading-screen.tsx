@@ -1,4 +1,5 @@
-import { motion } from 'motion/react';
+import { motion, animate } from 'motion/react';
+import { useEffect, useState, useRef } from 'react';
 
 const StarIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 100 100" className={className}>
@@ -64,9 +65,41 @@ const LightningIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-export function LoadingScreen() {
+export function LoadingScreen({ onComplete }: { onComplete?: () => void }) {
+  const numberRef = useRef<HTMLSpanElement>(null);
+  const [isDone, setIsDone] = useState(false);
+
+  const onCompleteRef = useRef(onComplete);
+  useEffect(() => {
+    onCompleteRef.current = onComplete;
+  }, [onComplete]);
+
+  useEffect(() => {
+    const animation = animate(0, 100, {
+      duration: 2.5,
+      ease: "easeInOut",
+      onUpdate: (latest) => {
+        if (numberRef.current) {
+          numberRef.current.textContent = Math.round(latest).toString();
+        }
+      },
+      onComplete: () => {
+        setIsDone(true);
+        if (onCompleteRef.current) {
+          setTimeout(() => {
+            if (onCompleteRef.current) onCompleteRef.current();
+          }, 150); // Small delay after hitting 100 before closing screen
+        }
+      }
+    });
+
+    return () => {
+      animation.stop();
+    };
+  }, []);
+
   return (
-    <div className="min-h-screen bg-[#070708] flex flex-col items-center justify-center overflow-hidden relative select-none">
+    <div className="w-full h-[100dvh] bg-[#070708] flex flex-col items-center justify-center overflow-hidden relative select-none">
       {/* Ambient Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] md:w-[60vw] h-[50vh] bg-[#5c24b6] opacity-[0.07] blur-[100px] rounded-[100%] pointer-events-none" />
 
@@ -87,6 +120,16 @@ export function LoadingScreen() {
             className="absolute -top-12 left-[3%] sm:-top-8 sm:left-[8%] md:-top-12 md:left-[10%] lg:-top-16 lg:left-[8%] xl:left-[12%] w-16 h-16 md:w-24 md:h-24 lg:w-[120px] lg:h-[120px] z-20 drop-shadow-lg"
           >
             <StarIcon className="w-full h-full object-contain" />
+          </motion.div>
+
+          {/* Background Loading Number */}
+          <motion.div 
+            initial={{ opacity: 0.1 }}
+            animate={{ opacity: isDone ? 0 : 0.1 }}
+            transition={{ duration: 0.2 }}
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[42vw] md:text-[300px] lg:text-[360px] font-['Anton'] text-white z-0 pointer-events-none flex items-center justify-center tracking-normal"
+          >
+            <span ref={numberRef}>0</span>
           </motion.div>
 
           {/* Main Metallic Typography */}
