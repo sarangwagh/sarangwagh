@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { LoadingScreen } from './components/loading-screen';
 import { Dashboard } from './components/dashboard';
 
-const SlicedTransition = ({ children }: { children: React.ReactNode }) => {
+const SlicedTransition = ({ children }: { children: React.ReactNode; key?: React.Key }) => {
   const totalStrips = 24;
   const [isMobile, setIsMobile] = useState(false);
 
