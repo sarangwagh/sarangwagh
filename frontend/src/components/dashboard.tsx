@@ -5,7 +5,7 @@ export function Dashboard() {
     <div className="w-full min-h-screen bg-[#000000] flex flex-col text-white font-sans overflow-x-hidden selection:bg-[#ffb800] selection:text-black">
       
       {/* HERO SECTION */}
-      <section className="w-full h-[100dvh] flex flex-col relative z-10">
+      <section id="home" className="w-full h-[100dvh] flex flex-col relative z-10">
         {/* Background Image with Vignette */}
         <div className="absolute inset-0 z-0 pointer-events-none flex justify-center items-center">
         <img 
