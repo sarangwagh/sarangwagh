@@ -9,7 +9,7 @@
 <br/>
 
 <!-- Profile Views & Social Badges -->
-<img src="https://komarev.com/ghpvc/?username=sarangwagh&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sarangwagh&base=318&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
 <a href="mailto:sarangwagh54321@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-Available-brightgreen?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me"/></a>
 
