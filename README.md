@@ -9,7 +9,7 @@
 <br/>
 
 <!-- Profile Views & Social Badges -->
-<img src="https://komarev.com/ghpvc/?username=sarangwagh04&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sarangwagh&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
 <a href="mailto:sarangwagh54321@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-Available-brightgreen?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me"/></a>
 
@@ -141,18 +141,18 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=sarangwagh04&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&ring_color=6C63FF" alt="GitHub Stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com/?user=sarangwagh04&theme=tokyonight&hide_border=true&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub Streak"/>
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=sarangwagh&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&ring_color=6C63FF" alt="GitHub Stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=sarangwagh&theme=tokyonight&hide_border=true&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
-  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sarangwagh04&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sarangwagh&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarangwagh04&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="95%"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sarangwagh&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="95%"/>
 </div>
 
 ---
@@ -160,7 +160,7 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=sarangwagh04&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=sarangwagh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies"/>
 </div>
 
 ---
@@ -169,9 +169,9 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 
 
   <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarangwagh04/sarangwagh04/refs/heads/output/github-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarangwagh04/sarangwagh04/refs/heads/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/sarangwagh04/sarangwagh04/refs/heads/output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/output/github-snake-dark.svg" />
   </picture>
 
 
@@ -182,7 +182,7 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarang-wagh)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarang54321@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarangwagh54321@gmail.com)
 [![X](https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sarangwagh04)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_sarangwagh_)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@@sarang_wagh)
@@ -192,7 +192,7 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 
 ### 💬 Got a project idea? Let's make it happen!
 
-<a href="mailto:sarang54321@gmail.com">
+<a href="mailto:sarangwagh54321@gmail.com">
   <img src="https://img.shields.io/badge/📧_Send_me_a_message-6C63FF?style=for-the-badge&logoColor=white" alt="Contact Me"/>
 </a>
 

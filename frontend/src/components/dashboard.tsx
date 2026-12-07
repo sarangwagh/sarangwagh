@@ -81,7 +81,7 @@ export function Dashboard() {
         </div>
 
         {/* Right Side Link */}
-        <a href="https://github.com/sarangwagh04" target="_blank" rel="noreferrer" className="text-[13px] border-b border-white pb-0.5 tracking-wide text-gray-200 hover:text-[#ffb800] hover:border-[#ffb800] transition-colors">
+        <a href="https://github.com/sarangwagh" target="_blank" rel="noreferrer" className="text-[13px] border-b border-white pb-0.5 tracking-wide text-gray-200 hover:text-[#ffb800] hover:border-[#ffb800] transition-colors">
           Hey! I'm on GitHub
         </a>
         
@@ -302,7 +302,7 @@ export function Dashboard() {
               LinkedIn <ExternalLink size={14} />
             </a>
             <div className="w-1 h-1 rounded-full bg-white/20"></div>
-            <a href="https://github.com/sarangwagh04" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-[#ffb800] transition-colors flex items-center gap-1 text-sm font-medium">
+            <a href="https://github.com/sarangwagh" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-[#ffb800] transition-colors flex items-center gap-1 text-sm font-medium">
               GitHub <ExternalLink size={14} />
             </a>
           </div>
