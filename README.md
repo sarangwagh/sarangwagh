@@ -141,18 +141,18 @@ fun_fact: "I love turning ideas into production-ready products 🚀"
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=sarangwagh&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&ring_color=6C63FF" alt="GitHub Stats"/>
+  <img width="49%" src="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/stats/stats.svg" alt="GitHub Stats"/>
   <img width="49%" src="https://streak-stats.demolab.com/?user=sarangwagh&theme=tokyonight&hide_border=true&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
-  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sarangwagh&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+  <img width="40%" src="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/stats/top-langs.svg" alt="Top Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sarangwagh&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="95%"/>
+  <img src="https://raw.githubusercontent.com/sarangwagh/sarangwagh/refs/heads/stats/activity-graph.svg" alt="Activity Graph" width="95%"/>
 </div>
 
 ---
